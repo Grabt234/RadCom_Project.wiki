@@ -1,0 +1,1 @@
+This will describe radar functionality of project
