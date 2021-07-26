@@ -19,4 +19,4 @@ In order to understand/utilize this projects one should be familiar with the fol
 and most importantly:
 * OFDM signals  
 
-#Project Functionality
+# Project Functionality
