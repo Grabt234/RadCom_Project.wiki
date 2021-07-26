@@ -18,3 +18,5 @@ In order to understand/utilize this projects one should be familiar with the fol
 * Ambiguity function generation
 and most importantly:
 * OFDM signals  
+
+#Project Functionality
