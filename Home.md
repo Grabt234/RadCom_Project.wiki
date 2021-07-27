@@ -39,4 +39,4 @@ These functions are specifically designed to allow one to easily interact with h
 
 ## Radar processing code 
 
-The radar processing code at this point is contained within project scripts. **They are note functions**.
+The radar processing code at this point is contained within project scripts. **They are not functions**.
