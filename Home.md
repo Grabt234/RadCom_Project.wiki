@@ -31,6 +31,8 @@ The code used in this project iteratively constructs signals from the smallest s
 
 ## FERS HDF5 utility code (reading and writing files)
 
+These functions are specifically designed to allow one to easily interact with he Flexible Extendible Radar Simulator. They allow on to read and write to HDF5 files. These allows one to easily write waveforms that can be used in FERS. It also allows one to load in the waveforms prior and post the FERS simulation. 
+
 ## Signal demodulation code for the purposes of communications
 
 ## Signal demodulation code for the purposes of radar processing
