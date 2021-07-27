@@ -2,7 +2,7 @@ Welcome to the RadCom_Project wiki!
 
 # Introduction
 
-This is aims to develop a dual purpose radar communications (RadCom) processing chain. The scope is not specifically limited to this processing chain as additional supporting code was required to both develop, test and validate the processing chain. As such the project includes the components:
+This project aims to develop a dual purpose radar communications (RadCom) processing chain. The scope is not specifically limited to this processing chain as additional supporting code was required to develop, test and validate it. As such the project includes the following components:
 * Signal constructing code
 * FERS HDF5 utility code (reading and writing files)
 * Signal demodulation code for the purposes of communications
@@ -23,15 +23,15 @@ and most importantly:
 
 ## Signal constructing code
 
-The code used in this project iteratively constructs signals from the smallest signal components, constantly concatenating them into larger signals. A nice analogy is the way base pairs build amino acids followed by amino acids building proteins. In the context of this project the signal can be described as follows (from its smallest components to its largest components).
-* Carrier
-* Symbol
-* Pulse
-* Frame
+The code used in this project iteratively constructs signals from the smallest signal components, constantly concatenating them into larger signals. A useful analogy is the way base pairs build amino acids followed by amino acids building proteins. In the context of this project the signal can be described as follows (from its smallest components comprising iteratively larger components).
+* Carriers
+* Symbols
+* Pulses
+* Frames
 
 ## FERS HDF5 utility code (reading and writing files)
 
-These functions are specifically designed to allow one to easily interact with he Flexible Extendible Radar Simulator. They allow on to read and write to HDF5 files. These allows one to easily write waveforms that can be used in FERS. It also allows one to load in the waveforms prior and post the FERS simulation. 
+These functions are specifically designed to allow one to easily interact with he Flexible Extendible Radar Simulator. They allow one to read and write to HDF5 files. These allows one to easily write waveforms that can be used in FERS. It also allows one to load in the waveforms prior and post the FERS simulation. 
 
 ## Signal demodulation code for the purposes of communications
 
