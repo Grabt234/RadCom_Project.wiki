@@ -38,3 +38,5 @@ These functions are specifically designed to allow one to easily interact with h
 ## Signal demodulation code for the purposes of radar processing
 
 ## Radar processing code 
+
+The radar processing code at this point is contained within project scripts. *They are note functions*.
