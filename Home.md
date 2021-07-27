@@ -20,3 +20,13 @@ and most importantly:
 * OFDM signals  
 
 # Project Functionality
+
+## Signal constructing code
+
+## FERS HDF5 utility code (reading and writing files)
+
+## Signal demodulation code for the purposes of communications
+
+## Signal demodulation code for the purposes of radar processing
+
+## Radar processing code 
