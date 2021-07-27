@@ -23,7 +23,7 @@ and most importantly:
 
 ## Signal constructing code
 
-The code used in this project iteratively constructs signals from the smallest signal components constant merging them into larger and larger signals. A nice analogy is the way base pairs build amino acids and then amino acids build proteins. In the context of this project the signal can be described as follows(from smallest components to the largest components).
+The code used in this project iteratively constructs signals from the smallest signal components, constantly concatenating them into larger signals. A nice analogy is the way base pairs build amino acids followed by amino acids building proteins. In the context of this project the signal can be described as follows (from its smallest components to its largest components).
 * Carrier
 * Symbol
 * Pulse
