@@ -14,13 +14,16 @@ Description:
 
 ## Continuous
 
-See: /Scripts/passiv_demos/cw_synthetic_ofdm_hdf_generation_1.m
+See: /Scripts/passive_demos/cw_synthetic_ofdm_hdf_generation_1.m
 
 Description:
 
-# Demodulating a/many Pulse/s (finding encoded bits)
+# Complete Demo 
 
-See: Scripts/synthetic_ofdm
+See: /Scripts/synthetic_demos
 
-* /synthetic_demod_single_pulse_3
-* /synthetic_demod_multi_pulse_4
+Description:
+* Wave generation: /synthetic_ofdm_hdf_generation_2
+* Wave ambiguity function: /synthetic_hf_emission_af
+* Wave demodulation (fers input or output): /synthetic_demod_3
+* Range-Doppler map of fers response: /plot_synthetic_response_rd
