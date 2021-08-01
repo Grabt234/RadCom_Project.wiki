@@ -23,7 +23,7 @@ Description:
 See: /Scripts/synthetic_demos
 
 Description:
-* Wave generation: /synthetic_ofdm_hdf_generation_2
-* Wave ambiguity function: /synthetic_hf_emission_af
+* Wave generation:                          /synthetic_ofdm_hdf_generation_2
+* Wave ambiguity function:                  /synthetic_hf_emission_af
 * Wave demodulation (fers input or output): /synthetic_demod_3
-* Range-Doppler map of fers response: /plot_synthetic_response_rd
+* Range-Doppler map of fers response:       /plot_synthetic_response_rd
