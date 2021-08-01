@@ -1,5 +1,7 @@
 Welcome to the RadCom_Project wiki!
 
+I assume like most people, one would like to just start. If so please go to the "Getting Started Page". For a more in depth introduction, please feel free to carry on reading :)
+
 # Introduction
 
 This project aims to develop a dual purpose radar communications (RadCom) processing chain. The scope is not specifically limited to this processing chain as additional supporting code was required to develop, test and validate it. As such the project includes the following components:
